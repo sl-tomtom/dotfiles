@@ -1,0 +1,5 @@
+{
+  "name": "Development Container",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "bash ~/.devcontainer/setup-gpg.sh"
+}
